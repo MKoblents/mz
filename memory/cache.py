@@ -1,6 +1,9 @@
-CACHE_LINES = 64
-WORDS_PER_LINE = 4
-LINE_BYTES = WORDS_PER_LINE * 4
+from memory.ram import RAM_BLOCK_BYTES, RAM_BLOCK_WORDS
+
+CACHE_BYTES = 1024
+WORDS_PER_LINE = RAM_BLOCK_WORDS
+LINE_BYTES = RAM_BLOCK_BYTES
+CACHE_LINES = CACHE_BYTES // LINE_BYTES
 
 
 class Cache:
@@ -12,10 +15,9 @@ class Cache:
         self.misses = 0
 
     def split_address(self, address: int) -> tuple[int, int, int]:
-        word = (address >> 2) % WORDS_PER_LINE
-        index = (address >> 4) % CACHE_LINES
-        tag = address >> 10
-        return tag, index, word
+        line, offset = divmod(address, LINE_BYTES)
+        tag, index = divmod(line, CACHE_LINES)
+        return tag, index, offset // 4
 
     def lookup(self, address: int) -> bool:
         tag, index, _ = self.split_address(address)
@@ -33,7 +35,8 @@ class Cache:
         _, index, _ = self.split_address(address)
         self.valid[index] = False
 
-    def set_tag(self, address: int) -> None:
+    def fill_line(self, address: int, words: list[int]) -> None:
         tag, index, _ = self.split_address(address)
+        self.data[index][:] = words
         self.tags[index] = tag
         self.valid[index] = True

@@ -1,6 +1,8 @@
 from isa import MEMORY_BYTES, WORD_MASK
 
 RAM_LATENCY = 10
+RAM_BLOCK_WORDS = 4
+RAM_BLOCK_BYTES = RAM_BLOCK_WORDS * 4
 
 
 class Ram:
@@ -12,6 +14,14 @@ class Ram:
             raise ValueError(f"address {address:#04x} out of range")
         word_index = address // 4
         return self.words[word_index]
+
+    def read_block(self, address: int) -> list[int]:
+        if address < 0 or address + RAM_BLOCK_BYTES > MEMORY_BYTES:
+            raise ValueError(f"block address {address:#06x} out of range")
+        if address % RAM_BLOCK_BYTES:
+            raise ValueError(f"unaligned block address {address:#06x}")
+        word_index = address // 4
+        return self.words[word_index : word_index + RAM_BLOCK_WORDS]
 
     def write(self, address: int, value: int) -> None:
         if address < 0 or address >= MEMORY_BYTES:
