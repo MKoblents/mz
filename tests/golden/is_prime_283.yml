@@ -29,7 +29,7 @@ out_code: |
   000c - 0A00000A - push 10
   0010 - 1C000000 - ult
   0014 - 05000000 - ret
-  0018 - 0A00FFF0 - push 65520
+  0018 - 0A00FFF8 - push 65528
   001c - 20000000 - load
   0020 - 01000000 - dup
   0024 - 10000004 - call 0x0004 ; digit?
@@ -40,7 +40,7 @@ out_code: |
   0038 - 31000018 - jmp 0x0018
   003c - 0A000030 - push 48
   0040 - 12000000 - sub
-  0044 - 0A00FFF0 - push 65520
+  0044 - 0A00FFF8 - push 65528
   0048 - 20000000 - load
   004c - 01000000 - dup
   0050 - 10000004 - call 0x0004 ; digit?
@@ -57,7 +57,7 @@ out_code: |
   007c - 0A000000 - push 0
   0080 - 0A000380 - push 896
   0084 - 21000000 - store
-  0088 - 0A00FFF0 - push 65520
+  0088 - 0A00FFF8 - push 65528
   008c - 20000000 - load
   0090 - 01000000 - dup
   0094 - 10000004 - call 0x0004 ; digit?
@@ -78,11 +78,11 @@ out_code: |
   00d0 - 0A000380 - push 896
   00d4 - 21000000 - store
   00d8 - 02000000 - drop
-  00dc - 0A00FFF0 - push 65520
+  00dc - 0A00FFF8 - push 65528
   00e0 - 20000000 - load
   00e4 - 0A000030 - push 48
   00e8 - 12000000 - sub
-  00ec - 0A00FFF0 - push 65520
+  00ec - 0A00FFF8 - push 65528
   00f0 - 20000000 - load
   00f4 - 01000000 - dup
   00f8 - 10000004 - call 0x0004 ; digit?
@@ -108,7 +108,7 @@ out_code: |
   0148 - 30000160 - jz 0x0160
   014c - 0A000030 - push 48
   0150 - 11000000 - add
-  0154 - 0A00FFF4 - push 65524
+  0154 - 0A00FFFC - push 65532
   0158 - 21000000 - store
   015c - 05000000 - ret
   0160 - 01000000 - dup
@@ -119,7 +119,7 @@ out_code: |
   0174 - 15000000 - mod
   0178 - 0A000030 - push 48
   017c - 11000000 - add
-  0180 - 0A00FFF4 - push 65524
+  0180 - 0A00FFFC - push 65532
   0184 - 21000000 - store
   0188 - 05000000 - ret
   018c - 01000000 - dup
@@ -143,7 +143,7 @@ out_code: |
   01d4 - 13000000 - mul
   01d8 - 11000000 - add
   01dc - 20000000 - load
-  01e0 - 0A00FFF4 - push 65524
+  01e0 - 0A00FFFC - push 65532
   01e4 - 21000000 - store
   01e8 - 07000000 - fromr
   01ec - 0A000001 - push 1
@@ -160,7 +160,7 @@ out_code: |
   0218 - 02000000 - drop
   021c - 05000000 - ret
   0220 - 0A000000 - push 0
-  0224 - 0A00FFF0 - push 65520
+  0224 - 0A00FFF8 - push 65528
   0228 - 20000000 - load
   022c - 01000000 - dup
   0230 - 0A00000A - push 10
@@ -221,7 +221,7 @@ out_code: |
   030c - 0A000384 - push 900
   0310 - 1000018C - call 0x018c ; pstr-type
   0314 - 0A00000A - push 10
-  0318 - 0A00FFF4 - push 65524
+  0318 - 0A00FFFC - push 65532
   031c - 21000000 - store
   0320 - 05000000 - ret
   0324 - 01000000 - dup
@@ -232,7 +232,7 @@ out_code: |
   0338 - 0A000000 - push 0
   033c - 1000013C - call 0x013c ; print-num
   0340 - 0A00000A - push 10
-  0344 - 0A00FFF4 - push 65524
+  0344 - 0A00FFFC - push 65532
   0348 - 21000000 - store
   034c - 05000000 - ret
   0350 - 1000028C - call 0x028c ; prime?
@@ -242,7 +242,7 @@ out_code: |
   0360 - 0A000000 - push 0
   0364 - 1000013C - call 0x013c ; print-num
   0368 - 0A00000A - push 10
-  036c - 0A00FFF4 - push 65524
+  036c - 0A00FFFC - push 65532
   0370 - 21000000 - store
   0374 - 05000000 - ret
   0378 - 100002F4 - call 0x02f4 ; main
@@ -319,10 +319,10 @@ out_log: |
   TICK:     50 MPC:   0 fetch0     WAIT PC:0x0080 SP:  1 RSP:  2 T:0 S:0 R:0x2f8 IR:0x0a000000 NZVC:0000
   TICK:     51 MPC:   0 fetch0     WAIT PC:0x0080 SP:  1 RSP:  2 T:0 S:0 R:0x2f8 IR:0x0a000000 NZVC:0000
   ... 1465 lines skipped ...
-  TICK:   1124 MPC:  11 push0      EXEC PC:0x0370 SP:  1 RSP:  1 T:10 S:0 R:0x37c IR:0x0a00fff4 NZVC:1000
+  TICK:   1124 MPC:  11 push0      EXEC PC:0x0370 SP:  1 RSP:  1 T:10 S:0 R:0x37c IR:0x0a00fffc NZVC:1000
   CACHE read hit  addr=0x0370
-  TICK:   1125 MPC:   0 fetch0     EXEC PC:0x0370 SP:  2 RSP:  1 T:65524 S:10 R:0x37c IR:0x0a00fff4 NZVC:1000
-  TICK:   1126 MPC:  32 store0     EXEC PC:0x0374 SP:  2 RSP:  1 T:65524 S:10 R:0x37c IR:0x21000000 NZVC:1000
+  TICK:   1125 MPC:   0 fetch0     EXEC PC:0x0370 SP:  2 RSP:  1 T:65532 S:10 R:0x37c IR:0x0a00fffc NZVC:1000
+  TICK:   1126 MPC:  32 store0     EXEC PC:0x0374 SP:  2 RSP:  1 T:65532 S:10 R:0x37c IR:0x21000000 NZVC:1000
   CACHE read hit  addr=0x0374
   TICK:   1127 MPC:   0 fetch0     EXEC PC:0x0374 SP:  0 RSP:  1 T:0 S:0 R:0x37c IR:0x21000000 NZVC:1000
   TICK:   1128 MPC:   6 ret0       EXEC PC:0x0378 SP:  0 RSP:  1 T:0 S:0 R:0x37c IR:0x05000000 NZVC:1000

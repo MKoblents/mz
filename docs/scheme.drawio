@@ -975,13 +975,13 @@
         <mxCell id="RBF-5JYjWjdROHiB2PRn-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#000000;strokeWidth=1.5;fontSize=10;fontColor=#000000;verticalAlign=top;spacingTop=4;" value="Address Decoder&lt;br&gt;(MMIO map: IN/OUT/RAM)" vertex="1">
           <mxGeometry height="70" width="160" x="-743.6600000000001" y="124.47000000000003" as="geometry" />
         </mxCell>
-        <mxCell id="RBF-5JYjWjdROHiB2PRn-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E0F7FA;strokeColor=#000000;strokeWidth=1.5;fontSize=10;fontColor=#000000;verticalAlign=top;spacingTop=4;" value="OUT reg&lt;br&gt;(MMIO out)&lt;br&gt;0xFFF4" vertex="1">
+        <mxCell id="RBF-5JYjWjdROHiB2PRn-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E0F7FA;strokeColor=#000000;strokeWidth=1.5;fontSize=10;fontColor=#000000;verticalAlign=top;spacingTop=4;" value="OUT reg&lt;br&gt;(MMIO out)&lt;br&gt;0xFFFC" vertex="1">
           <mxGeometry height="65" width="110" x="-341.3900000000001" y="17" as="geometry" />
         </mxCell>
         <mxCell id="RBF-5JYjWjdROHiB2PRn-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ECEFF1;strokeColor=#000000;strokeWidth=1.5;fontSize=10;fontColor=#000000;verticalAlign=top;spacingTop=4;" value="Output device&lt;br&gt;(external)" vertex="1">
           <mxGeometry height="65" width="120" x="-171.3900000000001" y="17" as="geometry" />
         </mxCell>
-        <mxCell id="RBF-5JYjWjdROHiB2PRn-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E0F7FA;strokeColor=#000000;strokeWidth=1.5;fontSize=10;fontColor=#000000;verticalAlign=top;spacingTop=4;" value="IN reg&lt;br&gt;(MMIO in)&lt;br&gt;0xFFF0" vertex="1">
+        <mxCell id="RBF-5JYjWjdROHiB2PRn-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E0F7FA;strokeColor=#000000;strokeWidth=1.5;fontSize=10;fontColor=#000000;verticalAlign=top;spacingTop=4;" value="IN reg&lt;br&gt;(MMIO in)&lt;br&gt;0xFFF8" vertex="1">
           <mxGeometry height="60" width="110" x="-341.3900000000001" y="147" as="geometry" />
         </mxCell>
         <mxCell id="RBF-5JYjWjdROHiB2PRn-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ECEFF1;strokeColor=#000000;strokeWidth=1.5;fontSize=10;fontColor=#000000;verticalAlign=top;spacingTop=4;" value="Input device&lt;br&gt;(external)" vertex="1">

@@ -137,7 +137,7 @@ out_code: |
   000c - 0A00000A - push 10
   0010 - 1C000000 - ult
   0014 - 05000000 - ret
-  0018 - 0A00FFF0 - push 65520
+  0018 - 0A00FFF8 - push 65528
   001c - 20000000 - load
   0020 - 01000000 - dup
   0024 - 10000004 - call 0x0004 ; digit?
@@ -148,7 +148,7 @@ out_code: |
   0038 - 31000018 - jmp 0x0018
   003c - 0A000030 - push 48
   0040 - 12000000 - sub
-  0044 - 0A00FFF0 - push 65520
+  0044 - 0A00FFF8 - push 65528
   0048 - 20000000 - load
   004c - 01000000 - dup
   0050 - 10000004 - call 0x0004 ; digit?
@@ -165,7 +165,7 @@ out_code: |
   007c - 0A000000 - push 0
   0080 - 0A0009B4 - push 2484
   0084 - 21000000 - store
-  0088 - 0A00FFF0 - push 65520
+  0088 - 0A00FFF8 - push 65528
   008c - 20000000 - load
   0090 - 01000000 - dup
   0094 - 10000004 - call 0x0004 ; digit?
@@ -186,11 +186,11 @@ out_code: |
   00d0 - 0A0009B4 - push 2484
   00d4 - 21000000 - store
   00d8 - 02000000 - drop
-  00dc - 0A00FFF0 - push 65520
+  00dc - 0A00FFF8 - push 65528
   00e0 - 20000000 - load
   00e4 - 0A000030 - push 48
   00e8 - 12000000 - sub
-  00ec - 0A00FFF0 - push 65520
+  00ec - 0A00FFF8 - push 65528
   00f0 - 20000000 - load
   00f4 - 01000000 - dup
   00f8 - 10000004 - call 0x0004 ; digit?
@@ -216,7 +216,7 @@ out_code: |
   0148 - 30000160 - jz 0x0160
   014c - 0A000030 - push 48
   0150 - 11000000 - add
-  0154 - 0A00FFF4 - push 65524
+  0154 - 0A00FFFC - push 65532
   0158 - 21000000 - store
   015c - 05000000 - ret
   0160 - 01000000 - dup
@@ -227,7 +227,7 @@ out_code: |
   0174 - 15000000 - mod
   0178 - 0A000030 - push 48
   017c - 11000000 - add
-  0180 - 0A00FFF4 - push 65524
+  0180 - 0A00FFFC - push 65532
   0184 - 21000000 - store
   0188 - 05000000 - ret
   018c - 01000000 - dup
@@ -251,7 +251,7 @@ out_code: |
   01d4 - 13000000 - mul
   01d8 - 11000000 - add
   01dc - 20000000 - load
-  01e0 - 0A00FFF4 - push 65524
+  01e0 - 0A00FFFC - push 65532
   01e4 - 21000000 - store
   01e8 - 07000000 - fromr
   01ec - 0A000001 - push 1
@@ -268,7 +268,7 @@ out_code: |
   0218 - 02000000 - drop
   021c - 05000000 - ret
   0220 - 0A000000 - push 0
-  0224 - 0A00FFF0 - push 65520
+  0224 - 0A00FFF8 - push 65528
   0228 - 20000000 - load
   022c - 01000000 - dup
   0230 - 0A00000A - push 10
@@ -319,7 +319,7 @@ out_code: |
   02e4 - 1B000000 - gt
   02e8 - 30000304 - jz 0x0304
   02ec - 0A000020 - push 32
-  02f0 - 0A00FFF4 - push 65524
+  02f0 - 0A00FFFC - push 65532
   02f4 - 21000000 - store
   02f8 - 0A000001 - push 1
   02fc - 12000000 - sub
@@ -357,7 +357,7 @@ out_code: |
   037c - 1A000000 - lt
   0380 - 300003C0 - jz 0x03c0
   0384 - 0A00002D - push 45
-  0388 - 0A00FFF4 - push 65524
+  0388 - 0A00FFFC - push 65532
   038c - 21000000 - store
   0390 - 01000000 - dup
   0394 - 0A000AC4 - push 2756
@@ -480,7 +480,7 @@ out_code: |
   0568 - 02000000 - drop
   056c - 05000000 - ret
   0570 - 0A000000 - push 0
-  0574 - 0A00FFF0 - push 65520
+  0574 - 0A00FFF8 - push 65528
   0578 - 20000000 - load
   057c - 01000000 - dup
   0580 - 0A00000A - push 10
@@ -538,7 +538,7 @@ out_code: |
   0650 - 0A000000 - push 0
   0654 - 0A000ABC - push 2748
   0658 - 21000000 - store
-  065c - 0A00FFF0 - push 65520
+  065c - 0A00FFF8 - push 65528
   0660 - 20000000 - load
   0664 - 01000000 - dup
   0668 - 0A00002D - push 45
@@ -548,7 +548,7 @@ out_code: |
   0678 - 0AFFFFFF - push -1
   067c - 0A000AB8 - push 2744
   0680 - 21000000 - store
-  0684 - 0A00FFF0 - push 65520
+  0684 - 0A00FFF8 - push 65528
   0688 - 20000000 - load
   068c - 310006AC - jmp 0x06ac
   0690 - 01000000 - dup
@@ -556,7 +556,7 @@ out_code: |
   0698 - 19000000 - eq
   069c - 300006AC - jz 0x06ac
   06a0 - 02000000 - drop
-  06a4 - 0A00FFF0 - push 65520
+  06a4 - 0A00FFF8 - push 65528
   06a8 - 20000000 - load
   06ac - 01000000 - dup
   06b0 - 0A00000A - push 10
@@ -604,7 +604,7 @@ out_code: |
   0758 - 21000000 - store
   075c - 31000764 - jmp 0x0764
   0760 - 02000000 - drop
-  0764 - 0A00FFF0 - push 65520
+  0764 - 0A00FFF8 - push 65528
   0768 - 20000000 - load
   076c - 310006AC - jmp 0x06ac
   0770 - 02000000 - drop
@@ -704,14 +704,14 @@ out_code: |
   08e8 - 21000000 - store
   08ec - 31000904 - jmp 0x0904
   08f0 - 0A000025 - push 37
-  08f4 - 0A00FFF4 - push 65524
+  08f4 - 0A00FFFC - push 65532
   08f8 - 21000000 - store
   08fc - 0A000001 - push 1
   0900 - 11000000 - add
   0904 - 31000920 - jmp 0x0920
   0908 - 01000000 - dup
   090c - 1000029C - call 0x029c ; fmt-at
-  0910 - 0A00FFF4 - push 65524
+  0910 - 0A00FFFC - push 65532
   0914 - 21000000 - store
   0918 - 0A000001 - push 1
   091c - 11000000 - add
@@ -731,7 +731,7 @@ out_code: |
   0954 - 0A000AFC - push 2812
   0958 - 1000018C - call 0x018c ; pstr-type
   095c - 0A00000A - push 10
-  0960 - 0A00FFF4 - push 65524
+  0960 - 0A00FFFC - push 65532
   0964 - 21000000 - store
   0968 - 05000000 - ret
   096c - 100004E8 - call 0x04e8 ; count-specs
@@ -742,12 +742,12 @@ out_code: |
   0980 - 0A000AFC - push 2812
   0984 - 1000018C - call 0x018c ; pstr-type
   0988 - 0A00000A - push 10
-  098c - 0A00FFF4 - push 65524
+  098c - 0A00FFFC - push 65532
   0990 - 21000000 - store
   0994 - 05000000 - ret
   0998 - 10000868 - call 0x0868 ; print-formatted
   099c - 0A00000A - push 10
-  09a0 - 0A00FFF4 - push 65524
+  09a0 - 0A00FFFC - push 65532
   09a4 - 21000000 - store
   09a8 - 05000000 - ret
   09ac - 1000092C - call 0x092c ; main
@@ -905,10 +905,10 @@ out_log: |
   TICK:     49 MPC:  32 store0     WAIT PC:0x0938 SP:  2 RSP:  1 T:2716 S:0 R:0x9b0 IR:0x21000000 NZVC:0000
   TICK:     50 MPC:  32 store0     WAIT PC:0x0938 SP:  2 RSP:  1 T:2716 S:0 R:0x9b0 IR:0x21000000 NZVC:0000
   ... 12501 lines skipped ...
-  TICK:   9418 MPC:  11 push0      EXEC PC:0x09a4 SP:  1 RSP:  1 T:10 S:0 R:0x9b0 IR:0x0a00fff4 NZVC:0100
+  TICK:   9418 MPC:  11 push0      EXEC PC:0x09a4 SP:  1 RSP:  1 T:10 S:0 R:0x9b0 IR:0x0a00fffc NZVC:0100
   CACHE read hit  addr=0x09a4
-  TICK:   9419 MPC:   0 fetch0     EXEC PC:0x09a4 SP:  2 RSP:  1 T:65524 S:10 R:0x9b0 IR:0x0a00fff4 NZVC:0100
-  TICK:   9420 MPC:  32 store0     EXEC PC:0x09a8 SP:  2 RSP:  1 T:65524 S:10 R:0x9b0 IR:0x21000000 NZVC:0100
+  TICK:   9419 MPC:   0 fetch0     EXEC PC:0x09a4 SP:  2 RSP:  1 T:65532 S:10 R:0x9b0 IR:0x0a00fffc NZVC:0100
+  TICK:   9420 MPC:  32 store0     EXEC PC:0x09a8 SP:  2 RSP:  1 T:65532 S:10 R:0x9b0 IR:0x21000000 NZVC:0100
   CACHE read hit  addr=0x09a8
   TICK:   9421 MPC:   0 fetch0     EXEC PC:0x09a8 SP:  0 RSP:  1 T:0 S:0 R:0x9b0 IR:0x21000000 NZVC:0100
   TICK:   9422 MPC:   6 ret0       EXEC PC:0x09ac SP:  0 RSP:  1 T:0 S:0 R:0x9b0 IR:0x05000000 NZVC:0100
